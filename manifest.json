@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.0",
-  "updatedAt": "2026-12-06T00:38:17.750Z",
+  "packVersion": "1.1.1",
+  "updatedAt": "2026-12-06T19:03:10.015Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "新增常驻核心原则 P-COLL-02（坚守用户显式约束与交互约定），防止长工具链、上下文恢复或用户纠偏后输出语言与交互边界漂移。"
+  "changelogSummary": "在 methodology-verification 技能手册的“如实汇报核对单”与退出自检清单中补充多节点/多环境现状盘点规则：禁止把早期计划文档或历史结论当作当前实时状态，全称断言前须逐目标只读核查或显式标注未核实范围。"
 }

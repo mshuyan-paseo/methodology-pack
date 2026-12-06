@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-12-07
+
+### Changed
+- 在 methodology-verification 技能手册的“如实汇报核对单”与退出自检清单中补充多节点/多环境现状盘点规则：禁止把早期计划文档或历史结论当作当前实时状态，全称断言前须逐目标只读核查或显式标注未核实范围。
+- 保留 CORE.md v1.1.0 现有 13 条原则不变，继续观察 P-COLL-02 与 P-GOAL-01 在更大样本下的表现。
+- 针对评分卡中反复失效的 3 类高频失误（过期证明/未核实状态断言、无证据臆测补丁、无进展盲目重试）提出确定性脚本与钩子硬化建议。
 ## [1.1.0] - 2026-12-06
 
 ### Changed
