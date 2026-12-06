@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-06
+
+### Changed
+- 新增常驻核心原则 P-COLL-02（坚守用户显式约束与交互约定），防止长工具链、上下文恢复或用户纠偏后输出语言与交互边界漂移。
+- 全局整合重构四份 methodology-* 技能手册：消除逐日追加造成的结构割裂，将退出标准统一收口至文末并合并重复条目。
+- 在 methodology-architecture 中补充既有验证命令复用与任务派发生命周期副作用预检；在 methodology-verification 中补充测试夹具非空过有效性核验；在 methodology-collaboration 中补充业务领域化配置组织、自动化先备份再恢复策略及延期项双向落盘规范。
+- 针对连续触发 harden 裁决的诊断、验证、熔断、交互保真、测试沙箱守卫与续接误报过滤输出 6 项确定性工程加固建议。
 ## [1.0.4] - 2026-12-06
 
 ### Changed

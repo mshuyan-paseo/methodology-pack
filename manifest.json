@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.0.4",
-  "updatedAt": "2026-12-05T19:03:18.581Z",
+  "packVersion": "1.1.0",
+  "updatedAt": "2026-12-06T00:38:17.750Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -127,6 +127,16 @@
       "lastTouchedIn": "1.0.0",
       "targetMistakeClass": "blind-compliance-broken-ux-or-excessive-questions",
       "playbook": "methodology-collaboration"
+    },
+    {
+      "id": "P-COLL-02",
+      "title": "坚守用户显式约束与交互约定",
+      "domain": "collaboration",
+      "status": "probation",
+      "introducedIn": "1.1.0",
+      "lastTouchedIn": "1.1.0",
+      "targetMistakeClass": "communication-convention-slip",
+      "playbook": "methodology-collaboration"
     }
   ],
   "skills": [
@@ -151,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-diagnosis 中新增“底层运行环境全链路核查与判别式证伪实验”检查节，要求新增绕行特性前先排查系统级拦截层并确保实验能区分备选假设。"
+  "changelogSummary": "新增常驻核心原则 P-COLL-02（坚守用户显式约束与交互约定），防止长工具链、上下文恢复或用户纠偏后输出语言与交互边界漂移。"
 }
