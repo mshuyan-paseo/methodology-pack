@@ -5,6 +5,10 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.2] - 2026-12-09
+
+### Changed
+- 在 methodology-diagnosis 技能手册的“采集第一手当前事实”、常见反模式与退出自检清单中补充全载体配置核查规则：在用户显式提及某项规则或准备做出“配置/规则不存在”的阴性判定前，须同步检索静态文件与工具链暴露的动态配置/策略源，定位权威规则前不得按默认习惯越位执行高副作用操作。
 ## [1.1.1] - 2026-12-07
 
 ### Changed

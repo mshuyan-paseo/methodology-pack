@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.1",
-  "updatedAt": "2026-12-06T19:03:10.015Z",
+  "packVersion": "1.1.2",
+  "updatedAt": "2026-12-08T19:02:25.949Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-verification 技能手册的“如实汇报核对单”与退出自检清单中补充多节点/多环境现状盘点规则：禁止把早期计划文档或历史结论当作当前实时状态，全称断言前须逐目标只读核查或显式标注未核实范围。"
+  "changelogSummary": "在 methodology-diagnosis 技能手册的“采集第一手当前事实”、常见反模式与退出自检清单中补充全载体配置核查规则：在用户显式提及某项规则或准备做出“配置/规则不存在”的阴性判定前，须同步检索静态文件与工具链暴露的动态配置/策略源，定位权威规则前不得按默认习惯越位执行高副作用操作。"
 }
