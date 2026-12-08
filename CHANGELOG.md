@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.3] - 2026-12-09
+
+### Changed
+- 在 methodology-diagnosis 技能手册的步骤 4、常见反模式与退出自检清单中补充“不变量全向量与兄弟模块对称排查”规范，防止安全与核心状态修复退化为单点封堵并遗漏平行通道或兄弟模块盲区。
+- 在 methodology-verification 技能手册的止损熔断小节与退出自检清单中补充“确定性策略与权限拦截立即停手”规则，遏制工具被前置门禁拒绝后的连续盲目重试。
+- 针对未验证完成声明、高频碎片编辑震荡与策略拦截重试三类反复出现的高频信号，提出确定性钩子加固建议替代继续追加核心宪章文字。
 ## [1.1.2] - 2026-12-09
 
 ### Changed
