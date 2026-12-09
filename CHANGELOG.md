@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.4] - 2026-12-10
+
+### Changed
+- 微调 CORE.md 中 P-DIAG-01 的触发、反模式与自检措辞，将第一手事实核查前置覆盖至方案推荐、派单审查、测试建模与结论撰写环节。
+- 在 methodology-architecture 手册中补充“方案/派单前置契约核验”与“测试替身语义保真”规范，防止凭记忆约定持久化路径、误述宿主能力或虚构真实依赖不存在的竞态。
+- 在 methodology-verification 手册中将确定性停手规则扩展至路径不存在与相同结构化失败载荷，并在如实汇报核对单中明确自动化体检工具覆盖口径声明与报告原文先行要求。
+- 针对反复复现的确定性重试循环、上游无证据派单建模及体检/清理口径盲区，输出 3 项确定性钩子与脚本硬化建议；将其余 3 类单次常规事故收入候选孵化池观察。
 ## [1.1.3] - 2026-12-09
 
 ### Changed

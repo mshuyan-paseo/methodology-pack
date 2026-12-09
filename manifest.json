@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.3",
-  "updatedAt": "2026-12-08T19:31:54.068Z",
+  "packVersion": "1.1.4",
+  "updatedAt": "2026-12-09T19:06:05.324Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -20,12 +20,12 @@
     },
     {
       "id": "P-DIAG-01",
-      "title": "先核实当前事实与根因类型，再动手修改",
+      "title": "先核实当前事实与根因，再动手或定方案",
       "domain": "diagnosis",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.0.0",
-      "targetMistakeClass": "premature-patching-without-evidence",
+      "lastTouchedIn": "1.1.4",
+      "targetMistakeClass": "unverified-upstream-spec-and-fake-modeling",
       "playbook": "methodology-diagnosis"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-diagnosis 技能手册的步骤 4、常见反模式与退出自检清单中补充“不变量全向量与兄弟模块对称排查”规范，防止安全与核心状态修复退化为单点封堵并遗漏平行通道或兄弟模块盲区。"
+  "changelogSummary": "微调 CORE.md 中 P-DIAG-01 的触发、反模式与自检措辞，将第一手事实核查前置覆盖至方案推荐、派单审查、测试建模与结论撰写环节。"
 }
