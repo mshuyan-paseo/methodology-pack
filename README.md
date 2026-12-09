@@ -7,6 +7,7 @@ Clean, de-businessed, versioned engineering methodology pack (`v1.0.0`) for codi
 - [`CORE.md`](./CORE.md) — Always-on cognitive and engineering charter (strictly bounded under 2,200 Chinese characters / 15 principles) synced into each agent's global always-on rules.
 - [`skills/`](./skills/) — Progressive-disclosure deep playbooks (`methodology-diagnosis`, `methodology-architecture`, `methodology-verification`, `methodology-collaboration`), compatible with `npx skills` and standard `SKILL.md` discovery.
 - [`manifest.json`](./manifest.json) — Machine-readable version metadata, core budget limits, principle registry, and skill catalog.
+- [`COLLABORATION.md`](./COLLABORATION.md) — Shared cross-host long-term collaboration principles (canonical source synced into each host's shared always-on prompt configuration).
 - [`CHANGELOG.md`](./CHANGELOG.md) — Semantic versioning release history.
 
 ## Privacy & Standard Compatibility
