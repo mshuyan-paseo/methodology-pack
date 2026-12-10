@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.5] - 2026-12-10
+
+### Changed
+- 微调 CORE.md 中 P-HEAL-01 的触发、动作与自检措辞，将工具报错、确定性拦截与参数非法纳入即刻停手重查边界，防止盲目连续重试。
+- 更新 methodology-architecture 手册，补充视图瞬态事件与持久化副作用解耦及服务端活跃运行态硬守卫规范。
+- 更新 methodology-verification 手册，细化外部命令行契约实测、禁止宽泛错误子串吞咽非缺失故障、破坏性操作真机落盘复验，以及未知工具/参数缺失/未收窄检索超时的确定性熔断要求。
+- 更新 methodology-collaboration 手册，补充共享工作树多代理并发写独占路径声明与宽范围版本控制回退禁令。
 ## [1.1.4] - 2026-12-10
 
 ### Changed
