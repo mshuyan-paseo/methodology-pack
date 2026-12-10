@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.6] - 2026-12-11
+
+### Changed
+- 更新 methodology-diagnosis 手册：在标准诊断步骤、常见反模式与退出标准中补充跨节点控制面缓存与目标执行端实时真源交叉核验、有状态常驻服务内存缓存与关闭回写生命周期核查，以及正式变更手册命令与动态配置路径的无副作用只读实证。
+- 更新 methodology-collaboration 手册：在未知副作用保护条款中明确跨节点接管或新建替代任务前的目标执行端实时状态交叉核验要求，防止因控制面缓存滞后引发并发双跑与不可逆重复副作用。
+- 保持 CORE.md 稳定并输出 3 项确定性工程加固建议（工具确定性报错熔断钩子、跨节点防双跑接管门禁、变更手册只读预检脚本）。
 ## [1.1.5] - 2026-12-10
 
 ### Changed

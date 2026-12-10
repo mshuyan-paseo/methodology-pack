@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.5",
-  "updatedAt": "2026-12-10T06:36:55.114Z",
+  "packVersion": "1.1.6",
+  "updatedAt": "2026-12-10T19:09:17.292Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "微调 CORE.md 中 P-HEAL-01 的触发、动作与自检措辞，将工具报错、确定性拦截与参数非法纳入即刻停手重查边界，防止盲目连续重试。"
+  "changelogSummary": "更新 methodology-diagnosis 手册：在标准诊断步骤、常见反模式与退出标准中补充跨节点控制面缓存与目标执行端实时真源交叉核验、有状态常驻服务内存缓存与关闭回写生命周期核查，以及正式变更手册命令与动态配置路径的无副作用只读实证。"
 }
