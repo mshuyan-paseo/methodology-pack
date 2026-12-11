@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.6",
-  "updatedAt": "2026-12-10T19:09:17.292Z",
+  "packVersion": "1.1.7",
+  "updatedAt": "2026-12-11T04:34:36.550Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "更新 methodology-diagnosis 手册：在标准诊断步骤、常见反模式与退出标准中补充跨节点控制面缓存与目标执行端实时真源交叉核验、有状态常驻服务内存缓存与关闭回写生命周期核查，以及正式变更手册命令与动态配置路径的无副作用只读实证。"
+  "changelogSummary": "更新 methodology-verification 手册：在集中修复与止损熔断小节及退出清单中补充单文件修改前置规划批量落盘与高频无收敛碎改止损规范，并明晰与计划内正常多处迭代的边界。"
 }

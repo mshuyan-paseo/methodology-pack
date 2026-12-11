@@ -5,6 +5,11 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.7] - 2026-12-11
+
+### Changed
+- 更新 methodology-verification 手册：在集中修复与止损熔断小节及退出清单中补充单文件修改前置规划批量落盘与高频无收敛碎改止损规范，并明晰与计划内正常多处迭代的边界。
+- 保持 CORE.md 稳定不扩容，针对确定性工具重试、编辑后门禁核验、单文件碎改检测及遥测误报过滤提出 4 项确定性硬化机制建议。
 ## [1.1.6] - 2026-12-11
 
 ### Changed
