@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.10] - 2026-12-13
+
+### Changed
+- 完成每周全局整合审计：核实核心宪章 13 条原则正交紧凑且在预算上限内，保持核心宪章不变，拒绝针对已吸收事故重复追加规则。
+- 精炼并补盲 methodology-verification 技能手册：在确定性失败熔断条目中显式补充“二进制文件或不受支持的内容类型”场景，要求立即切换适配探查手段而非原样重试。
+- 针对近 7 天评分卡持续触发加固裁决的高频失误与采集噪声，输出 6 项确定性工程加固建议（钩子、脚本、静态检查与 CI 门禁），推动重复失效防线由软约束下沉为确定性机制。
 ## [1.1.9] - 2026-12-13
 
 ### Changed

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.9",
-  "updatedAt": "2026-12-12T20:05:45.144Z",
+  "packVersion": "1.1.10",
+  "updatedAt": "2026-12-12T20:32:32.215Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "核心宪章 P-COLL-02（坚守用户显式约束与交互约定）结束观察期正式转正（probation → active），保持原则卡片不变、不新增原则。"
+  "changelogSummary": "完成每周全局整合审计：核实核心宪章 13 条原则正交紧凑且在预算上限内，保持核心宪章不变，拒绝针对已吸收事故重复追加规则。"
 }
