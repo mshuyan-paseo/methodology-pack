@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.7",
-  "updatedAt": "2026-12-11T04:34:36.550Z",
+  "packVersion": "1.1.8",
+  "updatedAt": "2026-12-12T11:33:45.778Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "更新 methodology-verification 手册：在集中修复与止损熔断小节及退出清单中补充单文件修改前置规划批量落盘与高频无收敛碎改止损规范，并明晰与计划内正常多处迭代的边界。"
+  "changelogSummary": "更新 methodology-verification 手册：补充发版前基线提交与依赖差异盘点、真实安装隔离边界构建、核心业务冒烟与界面目标视口渲染核验，以及同功能区跨轮次反复缺陷的止损重设计与发版前对抗式差异评审要求。"
 }

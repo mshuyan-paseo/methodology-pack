@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.8] - 2026-12-12
+
+### Changed
+- 更新 methodology-verification 手册：补充发版前基线提交与依赖差异盘点、真实安装隔离边界构建、核心业务冒烟与界面目标视口渲染核验，以及同功能区跨轮次反复缺陷的止损重设计与发版前对抗式差异评审要求。
+- 更新 methodology-collaboration 手册：明确只读采集生产配置与日志必须实行默认拒绝及键名白名单前置放行，并在防并发双跑规范中补充异步唤醒/续派后的生效观察窗口。
+- 更新 methodology-architecture 手册：细化测试替身导出面与注册时序保真要求，以及并发共享单飞取消归属、单次结算、订阅生命周期、失败退避与探测操作破坏性副作用的前置契约核验。
+- 更新 methodology-diagnosis 手册：与协作手册对齐，在跨节点控制面交叉核验中补充异步唤醒/续派后的观察窗口要求，保持跨入口一致。
 ## [1.1.7] - 2026-12-11
 
 ### Changed
