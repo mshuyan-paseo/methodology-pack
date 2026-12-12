@@ -5,6 +5,14 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.9] - 2026-12-13
+
+### Changed
+- 核心宪章 P-COLL-02（坚守用户显式约束与交互约定）结束观察期正式转正（probation → active），保持原则卡片不变、不新增原则。
+- 重构精简 methodology-diagnosis 手册：补充“已有反证优先控制变量证伪后再定因与提问”的诊断纪律，合并冗余表述。
+- 重构精简 methodology-architecture 手册：补充“首轮全量调用入口盘点与复审阻断/观察项分流守门”规范，压缩并理顺契约与生命周期条款。
+- 重构精简 methodology-verification 手册：合并拆解多段过长条款，并在收尾与如实汇报核对单中新增“精确核验目标终态谓词（禁止以中间态冒充清理/归档终态）”。
+- 针对近 7 天评分卡持续处于 harden 裁决的 6 类反复失误，提出钩子、静态校验、收尾核对脚本与发布流水线门禁等确定性硬化方案。
 ## [1.1.8] - 2026-12-12
 
 ### Changed
