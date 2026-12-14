@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.11] - 2026-12-14
+
+### Changed
+- 更新 `CORE.md`（`P-ARCH-03`、`P-COLL-02`）精简索引，并更新 `methodology-architecture` 与 `methodology-collaboration` 技能手册：
+  - 补充跨端插件最低版本底线契约：取受支持各端最新稳定版最小值 `min(PC 最新版, 移动端最新版)`，并在底线版本 SDK/源码中核实全部所调公开 API 可用；
+  - 补充运行中插单与需求变更合并覆写唯一任务台账规范：先消除旧假设再派单与收尾核对。
 ## [1.1.10] - 2026-12-13
 
 ### Changed

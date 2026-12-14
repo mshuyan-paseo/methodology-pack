@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.10",
-  "updatedAt": "2026-12-12T20:32:32.215Z",
+  "packVersion": "1.1.11",
+  "updatedAt": "2026-12-14T08:17:11.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -64,7 +64,7 @@
       "domain": "architecture",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.0.0",
+      "lastTouchedIn": "1.1.11",
       "targetMistakeClass": "contract-guessing-and-prompt-drift",
       "playbook": "methodology-architecture"
     },
@@ -134,7 +134,7 @@
       "domain": "collaboration",
       "status": "probation",
       "introducedIn": "1.1.0",
-      "lastTouchedIn": "1.1.0",
+      "lastTouchedIn": "1.1.11",
       "targetMistakeClass": "communication-convention-slip",
       "playbook": "methodology-collaboration"
     }
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "完成每周全局整合审计：核实核心宪章 13 条原则正交紧凑且在预算上限内，保持核心宪章不变，拒绝针对已吸收事故重复追加规则。"
+  "changelogSummary": "沉淀两条长期工程规则：在 CORE.md（P-ARCH-03、P-COLL-02）增补精简索引，并在 methodology-architecture 与 methodology-collaboration 手册补充跨端插件版本底线取 min(PC最新版, 移动端最新版) 与运行中插单合并覆写唯一任务台账细则。"
 }
