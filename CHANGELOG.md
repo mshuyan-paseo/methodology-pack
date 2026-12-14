@@ -5,6 +5,11 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.12] - 2026-12-15
+
+### Changed
+- 在 methodology-collaboration 手册补充“共享多环境实例写操作显式白名单”与“目标上下文选址优先级及拒绝便利兜底”两项通用操作细则，并同步更新退出自检清单。
+- 保持 CORE.md 稳定不变，继续观察 1.1.11 规则成效，并对高频复发的终态验证、确定性拦截重试与共享资源边界提出确定性门禁加固建议。
 ## [1.1.11] - 2026-12-14
 
 ### Changed

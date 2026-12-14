@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.11",
-  "updatedAt": "2026-12-14T08:17:11.000Z",
+  "packVersion": "1.1.12",
+  "updatedAt": "2026-12-14T19:04:32.521Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "沉淀两条长期工程规则：在 CORE.md（P-ARCH-03、P-COLL-02）增补精简索引，并在 methodology-architecture 与 methodology-collaboration 手册补充跨端插件版本底线取 min(PC最新版, 移动端最新版) 与运行中插单合并覆写唯一任务台账细则。"
+  "changelogSummary": "在 methodology-collaboration 手册补充“共享多环境实例写操作显式白名单”与“目标上下文选址优先级及拒绝便利兜底”两项通用操作细则，并同步更新退出自检清单。"
 }
