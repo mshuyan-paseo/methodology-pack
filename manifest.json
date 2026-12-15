@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.12",
-  "updatedAt": "2026-12-14T19:04:32.521Z",
+  "packVersion": "1.1.13",
+  "updatedAt": "2026-12-15T19:04:20.060Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -84,8 +84,8 @@
       "domain": "verification",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.0.0",
-      "targetMistakeClass": "unverified-or-stale-completion-claims",
+      "lastTouchedIn": "1.1.13",
+      "targetMistakeClass": "proxy-signal-substituted-for-target-end-state",
       "playbook": "methodology-verification"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-collaboration 手册补充“共享多环境实例写操作显式白名单”与“目标上下文选址优先级及拒绝便利兜底”两项通用操作细则，并同步更新退出自检清单。"
+  "changelogSummary": "微调 CORE.md 中 P-VERF-01：明确禁止以进程存活、规则命中等中间运行态信号冒充用户可达终态验收。"
 }

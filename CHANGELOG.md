@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.13] - 2026-12-16
+
+### Changed
+- 微调 CORE.md 中 P-VERF-01：明确禁止以进程存活、规则命中等中间运行态信号冒充用户可达终态验收。
+- 更新 methodology-diagnosis：补充禁止将“待确认/推断”文档注释直接升格为写操作事实依据，以及隔离运行时须内部实测网络出口与域名解析。
+- 更新 methodology-architecture：补充派发前核对新需求指令与既有唯一状态机登记路径兼容性的要求。
+- 更新 methodology-verification 与 methodology-collaboration：细化过程性中间信号与可达终态核验边界，以及长耗时异步派单超时、非自匹配等待与只读探测活跃流程规范。
 ## [1.1.12] - 2026-12-15
 
 ### Changed
