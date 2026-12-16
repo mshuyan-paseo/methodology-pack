@@ -5,6 +5,14 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.14] - 2026-12-17
+
+### Changed
+- 微调 CORE.md 中 P-SAFE-01：将环境变更、常驻任务与受阻降级纳入显式授权边界，禁止擅改环境、私建监控与越规降级。
+- 更新 methodology-verification：补充正式发版洁净全量构建、自动生成注册清单完整性与真实启动冒烟核验。
+- 更新 methodology-collaboration：补充宿主环境变更/后台常驻任务/受阻降级授权边界，并扩展进程清理防命令行子串自匹配与排除当前进程号要求。
+- 更新 methodology-diagnosis：补充共享运行时卸载前反向引用扫描及结构化配置改写前备份与契约必填项校验。
+- 新增 4 条确定性加固建议，针对洁净构建发版门禁、确定性报错/远端断连熔断、长工具链语言合规校验与越界环境变更预检提供自动化机制。
 ## [1.1.13] - 2026-12-16
 
 ### Changed

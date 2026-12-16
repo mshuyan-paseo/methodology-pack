@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.13",
-  "updatedAt": "2026-12-15T19:04:20.060Z",
+  "packVersion": "1.1.14",
+  "updatedAt": "2026-12-16T19:05:13.586Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -114,8 +114,8 @@
       "domain": "safety",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.0.0",
-      "targetMistakeClass": "scope-creep-secret-leak-or-unsafe-side-effect",
+      "lastTouchedIn": "1.1.14",
+      "targetMistakeClass": "unauthorized-env-mutation-and-fallback-overreach",
       "playbook": "methodology-collaboration"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "微调 CORE.md 中 P-VERF-01：明确禁止以进程存活、规则命中等中间运行态信号冒充用户可达终态验收。"
+  "changelogSummary": "微调 CORE.md 中 P-SAFE-01：将环境变更、常驻任务与受阻降级纳入显式授权边界，禁止擅改环境、私建监控与越规降级。"
 }
