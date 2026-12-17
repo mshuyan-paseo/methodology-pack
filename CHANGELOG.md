@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.15] - 2026-12-18
+
+### Changed
+- 在 methodology-verification 技能中新增多运行态与非对称校验门禁核查项，防范仅凭单端状态回读放行导致消费端加载失败。
+- 在 methodology-diagnosis 技能中新增跨层日志与横向并发关联排查项，防范仅凭上层局部报错误判全局运行时故障。
+- 保持 CORE.md 稳定不变，将单次调度串行阻塞与决策表达晦涩问题纳入孵化池观察，并对重复调用空转与非对称门禁缺口提出确定性固化建议。
 ## [1.1.14] - 2026-12-17
 
 ### Changed
