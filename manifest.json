@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.15",
-  "updatedAt": "2026-12-17T19:03:23.173Z",
+  "packVersion": "1.1.16",
+  "updatedAt": "2026-12-18T19:03:29.059Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-verification 技能中新增多运行态与非对称校验门禁核查项，防范仅凭单端状态回读放行导致消费端加载失败。"
+  "changelogSummary": "在 methodology-verification 技能中新增“真实执行引擎与有状态边界核验”检查项，防范用孤立求值器或静态模拟数据替代真实运行时引擎，并要求覆盖冷启动默认值、首次写入后二次重入与父子任务聚合三类状态边界。"
 }

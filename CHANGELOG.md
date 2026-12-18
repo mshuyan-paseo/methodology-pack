@@ -5,6 +5,11 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.16] - 2026-12-19
+
+### Changed
+- 在 methodology-verification 技能中新增“真实执行引擎与有状态边界核验”检查项，防范用孤立求值器或静态模拟数据替代真实运行时引擎，并要求覆盖冷启动默认值、首次写入后二次重入与父子任务聚合三类状态边界。
+- 针对长工具链后语言漂移、确定性报错原样重试及陈旧/孤立代理验证等反复失效模式，提出确定性钩子与门禁脚本硬化建议，不向 CORE.md 追加冗余文字规则。
 ## [1.1.15] - 2026-12-18
 
 ### Changed
