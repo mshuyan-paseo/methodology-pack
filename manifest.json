@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.17",
-  "updatedAt": "2026-12-19T19:03:46.452Z",
+  "packVersion": "1.1.18",
+  "updatedAt": "2026-12-19T19:32:24.944Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-collaboration 技能中新增“敏感配置读取的异常失败封闭（Fail-Closed）护栏”，明确派单与执行双侧须采用白名单字段提取并在解析失败时仅输出错误类型或安全摘要，禁止回显原始文件内容。"
+  "changelogSummary": "在 methodology-verification 技能中增补“确定性工具失败与检索超时熔断清单”，明确文件检索超时、路径缺失与参数类型校验失败时必须先改变前提或查阅契约再行动，严禁原样重试。"
 }

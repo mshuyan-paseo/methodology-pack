@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.18] - 2026-12-20
+
+### Changed
+- 在 methodology-verification 技能中增补“确定性工具失败与检索超时熔断清单”，明确文件检索超时、路径缺失与参数类型校验失败时必须先改变前提或查阅契约再行动，严禁原样重试。
+- 保持 CORE.md 核心宪章稳定不变，识别并排除了本期 3 条未验证完成误报告警，避免基于噪声信号造成规则膨胀。
+- 针对确定性工具失败重试、跨模块契约对齐、碎片化编辑检测与验收告警误报提出 4 项确定性固化机制建议。
 ## [1.1.17] - 2026-12-20
 
 ### Changed
