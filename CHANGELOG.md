@@ -5,6 +5,14 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-12-20
+
+### Changed
+- 精简 P-ARCH-03 与 P-COLL-02 正文至 110 字以内，移除核心宪章中的过细操作表述，严格守住单条与全局预算余量。
+- 在 methodology-architecture 中承接下沉的多端最低兼容基线核验与转派需求不变量对齐检查项。
+- 在 methodology-diagnosis 中增补变更与派单前事实核验清单，覆盖推断与实证区分、多层面状态语义核查、配置引用反查及前提不符停手条款。
+- 在 methodology-verification 中增补真实运行时与端到端终态验收核查清单，覆盖洁净构建、真实执行引擎与有状态边界、多端非对称加载及用户可见可达实测。
+- 在 methodology-collaboration 中增补敏感配置白名单读取与异常脱敏规范、跨环境授权与托管编排核查、插单唯一台账及长链路防语言漂移终审，并针对高频 harden 项输出 6 条确定性门禁硬化建议。
 ## [1.1.18] - 2026-12-20
 
 ### Changed
