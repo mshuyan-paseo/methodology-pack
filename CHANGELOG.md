@@ -5,6 +5,11 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.17] - 2026-12-20
+
+### Changed
+- 在 methodology-collaboration 技能中新增“敏感配置读取的异常失败封闭（Fail-Closed）护栏”，明确派单与执行双侧须采用白名单字段提取并在解析失败时仅输出错误类型或安全摘要，禁止回显原始文件内容。
+- 将本期 3 类单会话常规失误（状态语义与投影层混淆、派单前提漂移致越权改写操作、收尾漏查耦合附属状态）沉淀至候选孵化池持续观察，保持 CORE.md 稳定精简。
 ## [1.1.16] - 2026-12-19
 
 ### Changed

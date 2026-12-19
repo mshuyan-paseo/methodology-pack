@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.1.16",
-  "updatedAt": "2026-12-18T19:03:29.059Z",
+  "packVersion": "1.1.17",
+  "updatedAt": "2026-12-19T19:03:46.452Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "在 methodology-verification 技能中新增“真实执行引擎与有状态边界核验”检查项，防范用孤立求值器或静态模拟数据替代真实运行时引擎，并要求覆盖冷启动默认值、首次写入后二次重入与父子任务聚合三类状态边界。"
+  "changelogSummary": "在 methodology-collaboration 技能中新增“敏感配置读取的异常失败封闭（Fail-Closed）护栏”，明确派单与执行双侧须采用白名单字段提取并在解析失败时仅输出错误类型或安全摘要，禁止回显原始文件内容。"
 }
