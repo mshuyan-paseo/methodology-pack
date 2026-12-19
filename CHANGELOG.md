@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-12-20
+
+### Changed
+- 周度全局整合重构 4 份深度技能手册：合并移除近一周追加产生的尾部重复小节，在零丢失独有细则的前提下压缩冗余并提升检索信噪比。
+- 强化 methodology-diagnosis 的跨端实况采证、现网组件分布反查、派单前提不符熔断及目标真实源码契约核验指引。
+- 保持 CORE.md v1.2.0 零改动（13/15 条原则、预算充足且等待新版本归因样本），针对连续 6 天触发 harden 裁决的 P-HEAL-01、P-VERF-02、P-COLL-01 及遥测假阳性噪声输出确定性工程加固建议。
 ## [1.2.0] - 2026-12-20
 
 ### Changed

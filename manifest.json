@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.0",
-  "updatedAt": "2026-12-19T20:05:08.686Z",
+  "packVersion": "1.2.1",
+  "updatedAt": "2026-12-19T20:34:10.427Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "精简 P-ARCH-03 与 P-COLL-02 正文至 110 字以内，移除核心宪章中的过细操作表述，严格守住单条与全局预算余量。"
+  "changelogSummary": "周度全局整合重构 4 份深度技能手册：合并移除近一周追加产生的尾部重复小节，在零丢失独有细则的前提下压缩冗余并提升检索信噪比。"
 }
