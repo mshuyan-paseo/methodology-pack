@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.3] - 2026-12-21
+
+### Changed
+- 强化 `CORE.md` 中的 `P-ARCH-02`（保持 ≤ 120 汉字推荐预算），明确新增能力、跨主机派单或操作界面前须先查清既有源码与已挂载工具/MCP 全集并记录复用，仅失效时重查，确无现成再自建或回退脚本。
+- 在 `methodology-architecture/SKILL.md` 新增“界面操作与工具能力先查后记、失效重探、最后回退”细则、反模式与退出自检项。
+
 ## [1.2.2] - 2026-12-21
 
 ### Changed

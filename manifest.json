@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.2",
-  "updatedAt": "2026-12-20T19:03:40.249Z",
+  "packVersion": "1.2.3",
+  "updatedAt": "2026-12-20T19:05:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -54,7 +54,7 @@
       "domain": "architecture",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.0.0",
+      "lastTouchedIn": "1.2.3",
       "targetMistakeClass": "reinventing-existing-capabilities",
       "playbook": "methodology-architecture"
     },
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "微调 P-VERF-01：明确要求对照原始需求执行真实环境端到端测试，并将失真替身纳入禁止冒充验收的反模式，同时精简字数。"
+  "changelogSummary": "强化 P-ARCH-02 与 methodology-architecture：新增界面/跨主机操作前工具/MCP 全集探测、持久化复用、失效重探与最后回退脚本闭环规范。"
 }
