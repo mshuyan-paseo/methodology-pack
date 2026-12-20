@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.1",
-  "updatedAt": "2026-12-19T20:34:10.427Z",
+  "packVersion": "1.2.2",
+  "updatedAt": "2026-12-20T19:03:40.249Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -84,8 +84,8 @@
       "domain": "verification",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.1.13",
-      "targetMistakeClass": "proxy-signal-substituted-for-target-end-state",
+      "lastTouchedIn": "1.2.2",
+      "targetMistakeClass": "proxy-signal-and-stale-build-verification-gap",
       "playbook": "methodology-verification"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "周度全局整合重构 4 份深度技能手册：合并移除近一周追加产生的尾部重复小节，在零丢失独有细则的前提下压缩冗余并提升检索信噪比。"
+  "changelogSummary": "微调 P-VERF-01：明确要求对照原始需求执行真实环境端到端测试，并将失真替身纳入禁止冒充验收的反模式，同时精简字数。"
 }

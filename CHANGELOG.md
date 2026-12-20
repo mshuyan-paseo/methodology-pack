@@ -5,6 +5,14 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.2] - 2026-12-21
+
+### Changed
+- 微调 P-VERF-01：明确要求对照原始需求执行真实环境端到端测试，并将失真替身纳入禁止冒充验收的反模式，同时精简字数。
+- 扩展 methodology-verification：新增需求驱动验收用例映射、替身契约保真核对与多轮全局审计防退化清单。
+- 扩展 methodology-diagnosis：新增升级真实源码差异比对、能力清单全量核查与最小实证探测步骤。
+- 扩展 methodology-collaboration：新增只读审计凭据载体禁区与配置解析失败路径防原文回显规范。
+- 沉淀 4 项确定性固化建议，覆盖真实环境需求验收门禁、前置证据采集脚本、确定性错重试熔断钩子与凭据读取/异常输出脱敏钩子。
 ## [1.2.1] - 2026-12-20
 
 ### Changed
