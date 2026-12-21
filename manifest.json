@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.3",
-  "updatedAt": "2026-12-20T19:05:00.000Z",
+  "packVersion": "1.2.4",
+  "updatedAt": "2026-12-21T19:04:12.815Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -114,8 +114,8 @@
       "domain": "safety",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.1.14",
-      "targetMistakeClass": "unauthorized-env-mutation-and-fallback-overreach",
+      "lastTouchedIn": "1.2.4",
+      "targetMistakeClass": "scope-creep-secret-leak-or-unsafe-side-effect",
       "playbook": "methodology-collaboration"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "强化 P-ARCH-02 与 methodology-architecture：新增界面/跨主机操作前工具/MCP 全集探测、持久化复用、失效重探与最后回退脚本闭环规范。"
+  "changelogSummary": "收紧安全边界原则并补充协作手册，明确凭据只读排查一律白名单列键、不可逆批量清理须先出清单并校验上限再执行，防止密钥明文泄露与误删数据。"
 }

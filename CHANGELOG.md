@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.4] - 2026-12-22
+
+### Changed
+- 收紧安全边界原则并补充协作手册，明确凭据只读排查一律白名单列键、不可逆批量清理须先出清单并校验上限再执行，防止密钥明文泄露与误删数据。
+- 在架构手册中补充原生配置优先查证与跨环境约束边界核验要求，减少盲目自制绕行方案与错误外推规则导致的返工。
+- 针对确定性报错反复重试、批量删除与敏感文件读取提出三项自动化硬拦截建议，用程序门禁替代重复文字提醒。
 ## [1.2.3] - 2026-12-21
 
 ### Changed
