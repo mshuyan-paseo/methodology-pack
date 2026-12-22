@@ -5,6 +5,11 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.6] - 2026-12-23
+
+### Changed
+- 明确跨会话、跨系统删除必须由派单方与执行方共同确认真实范围后才能执行，未获确认一律保留，避免双方理解不一致造成误删。
+- 在协作手册新增双方确认删除范围的四步流程，并要求检查只读脚本是否含有会被解释成删除的命令名或别名。
 ## [1.2.5] - 2026-12-23
 
 ### Changed

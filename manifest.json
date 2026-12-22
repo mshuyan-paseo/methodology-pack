@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.5",
-  "updatedAt": "2026-12-22T19:05:06.790Z",
+  "packVersion": "1.2.6",
+  "updatedAt": "2026-12-22T19:38:21.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -114,8 +114,8 @@
       "domain": "safety",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.2.5",
-      "targetMistakeClass": "unsafe-script-deletion-and-symbol-collision",
+      "lastTouchedIn": "1.2.6",
+      "targetMistakeClass": "unconfirmed-cross-session-deletion-scope",
       "playbook": "methodology-collaboration"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "收紧安全边界原则，明确涉密排查禁印原文、高危删除须启报错即停与路径清单断言、改配置须保留原属主权限，降低误删与明文泄露风险。"
+  "changelogSummary": "明确跨会话、跨系统删除必须由派单方与执行方共同确认真实范围后才能执行，未获确认一律保留，避免双方理解不一致造成误删。"
 }
