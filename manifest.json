@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.4",
-  "updatedAt": "2026-12-21T19:04:12.815Z",
+  "packVersion": "1.2.5",
+  "updatedAt": "2026-12-22T19:05:06.790Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -114,8 +114,8 @@
       "domain": "safety",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.2.4",
-      "targetMistakeClass": "scope-creep-secret-leak-or-unsafe-side-effect",
+      "lastTouchedIn": "1.2.5",
+      "targetMistakeClass": "unsafe-script-deletion-and-symbol-collision",
       "playbook": "methodology-collaboration"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "收紧安全边界原则并补充协作手册，明确凭据只读排查一律白名单列键、不可逆批量清理须先出清单并校验上限再执行，防止密钥明文泄露与误删数据。"
+  "changelogSummary": "收紧安全边界原则，明确涉密排查禁印原文、高危删除须启报错即停与路径清单断言、改配置须保留原属主权限，降低误删与明文泄露风险。"
 }

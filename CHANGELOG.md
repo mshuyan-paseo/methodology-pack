@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.5] - 2026-12-23
+
+### Changed
+- 收紧安全边界原则，明确涉密排查禁印原文、高危删除须启报错即停与路径清单断言、改配置须保留原属主权限，降低误删与明文泄露风险。
+- 在协作手册补充高危脚本删除、涉密文本只读排查与关键配置替换检查项，防止静默失败、符号冲突和失联故障。
+- 在诊断手册增加二手结论核验、间接状态区分与高成本重跑前调用链预检步骤，减少无效重跑和返工。
+- 在验证手册补充自然语言口径全量扫描和原始数据程序直出要求，避免旧口径残留与手工抄数出错。
 ## [1.2.4] - 2026-12-22
 
 ### Changed
