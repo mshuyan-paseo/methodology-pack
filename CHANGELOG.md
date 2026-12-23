@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.7] - 2026-12-24
+
+### Changed
+- 补强了显式约束遵守原则的触发时机，要求方案设计与派单前严格贴合用户明确的目标、范围与节奏，确需偏离须先征得同意，减少因图省事导致的返工。
+- 在协作手册中补充了显式约束保真与独立小任务解耦闭环步骤，避免无关需求绑在大型长周期改造上拖慢交付。
+- 在验证手册中补充了防静默吞错、门禁跑真实步骤及漏洞当轮横扫细则，堵住假成功报喜与同类发布故障连环发生。
 ## [1.2.6] - 2026-12-23
 
 ### Changed

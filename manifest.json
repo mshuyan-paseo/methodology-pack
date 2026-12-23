@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.6",
-  "updatedAt": "2026-12-22T19:38:21.000Z",
+  "packVersion": "1.2.7",
+  "updatedAt": "2026-12-23T19:05:06.821Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -134,8 +134,8 @@
       "domain": "collaboration",
       "status": "probation",
       "introducedIn": "1.1.0",
-      "lastTouchedIn": "1.2.0",
-      "targetMistakeClass": "long-chain-language-drift-and-unverified-ux",
+      "lastTouchedIn": "1.2.7",
+      "targetMistakeClass": "unilateral-constraint-deviation-and-repeat-drift",
       "playbook": "methodology-collaboration"
     }
   ],
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "明确跨会话、跨系统删除必须由派单方与执行方共同确认真实范围后才能执行，未获确认一律保留，避免双方理解不一致造成误删。"
+  "changelogSummary": "补强了显式约束遵守原则的触发时机，要求方案设计与派单前严格贴合用户明确的目标、范围与节奏，确需偏离须先征得同意，减少因图省事导致的返工。"
 }
