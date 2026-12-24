@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.8] - 2026-12-25
+
+### Changed
+- 补强自愈止损原则，要求多轮返修前先核对跨轮趋势与复发区域，避免越修越乱却误称为根治。
+- 在验证手册新增多轮返修收敛核查项，明确问题数不降或持续引入新错时必须停手重设计。
+- 在架构手册补充独立任务解耦并行与临时约束退出条件清单，减少独立变更被大任务阻塞与资源空等。
 ## [1.2.7] - 2026-12-24
 
 ### Changed

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.7",
-  "updatedAt": "2026-12-23T19:05:06.821Z",
+  "packVersion": "1.2.8",
+  "updatedAt": "2026-12-24T19:04:13.786Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -104,7 +104,7 @@
       "domain": "verification",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.1.5",
+      "lastTouchedIn": "1.2.8",
       "targetMistakeClass": "blind-retry-loops-without-convergence",
       "playbook": "methodology-verification"
     },
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "补强了显式约束遵守原则的触发时机，要求方案设计与派单前严格贴合用户明确的目标、范围与节奏，确需偏离须先征得同意，减少因图省事导致的返工。"
+  "changelogSummary": "补强自愈止损原则，要求多轮返修前先核对跨轮趋势与复发区域，避免越修越乱却误称为根治。"
 }
