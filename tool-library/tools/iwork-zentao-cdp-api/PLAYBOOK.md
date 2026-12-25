@@ -1,0 +1,27 @@
+## 架构与鉴权机制
+- 前端页面运行在 `micro-app` 子应用，生产后端网关不是主站域名，而是子应用 `umi` 入口配置的 `<apigw-origin>/api`（可通过读取已加载子应用入口脚本中的 `PROD` 映射确认）。
+- 当桌面 Chrome 以 `--remote-debugging-port=9222` 运行且已登录工作台时，优先用 Node v24 原生 `WebSocket` 连接 `http://127.0.0.1:9222/json/list` 匹配到的工作台标签页，通过 CDP `Runtime.evaluate` 在浏览器内存上下文直接发起 `fetch`，全程无需点击 UI，也无需将 token 导出到进程外。
+- 必需请求头（均从页面 `localStorage` 内存现场组装，绝不输出原文）：
+  - `authorization`: `"Bearer " + JSON.parse(localStorage.getItem("jwt")).value`
+  - `QFCTid`: `userinfo.tenantId`
+  - `QFCSid`: `userinfo.systemId`
+  - `lang`: `"zh-cn"`，`userAgent`: `"pc"`，`content-type`: `"application/json"`
+
+## 已实测跑通的接口契约（前缀均为 `<apigw-origin>/api/collaboration-center`）
+1. **查询单条任务详情**：`POST /api/scrum/item/query`
+   - Body：`{ businessProjectId, itemId, type: "TASK", templateType: "GENERAL" }`
+2. **修改任务标题或状态**：`POST /api/scrum/item/edit`
+   - 关键约束：**必须传 `changeProperty`**，否则接口返回 `200 success` 但不更新字段！
+   - 改标题：`{ businessProjectId, itemId, sprintId: null, changeProperty: "subject", subject: "<新标题>" }`
+   - 改状态：`{ businessProjectId, itemId, sprintId: null, changeProperty: "statusId", statusId: <目标状态ID> }`（先通过 `GET /api/status/list/flow?businessProjectId=<pid>&itemType=TASK&itemSubType=TASK_GENERAL` 查询枚举，完成态对应 `type: "done"` / 名称「已发布」）
+3. **查询任务工时明细**：`GET /api/scrum/working-hour?type=task&scrumItemId=<itemId>&businessProjectId=<pid>`
+4. **申报/新建工时（无前端日期选择器限制）**：`POST /api/scrum/working-hour`
+   - Body：`{ date: "YYYY-MM-DD 00:00:00", workDescription, consumeHours, remarks: "", applicantUserId, applicantUserName, businessProjectId, scrumItemId, type: "task" }`
+   - 说明：前端日历通过 `GET /api/scrum/working-hour/getWorkingDayRange` 限制可选日期，但后端接口直接接受历史日期，无需先填近日期再走批量更新日期。
+5. **置为已发布后触发工时审批流**：`POST /api/workflow/batchWorkHourApplyWork`
+   - Body：`{ businessProjectId, scrumItemId, loginName, businessProjectName, type: "TASK" }`
+   - 必须先确认 `actualHours > 0` 且已改状态为已发布，再调用此接口；调用后回读 `item/query` 校验 `processInstanceId` 非空。
+
+## 强制安全与幂等护栏
+- 写入前先查 `item/query` 校验 `predictHours`、日期、状态，先查 `GET /api/scrum/working-hour` 防止重复叠加申报。
+- 写入后必须回读 `item/query` 与 `working-hour` 确认真实落库，并在需要时调用 CDP `Page.reload` 刷新前端显示。

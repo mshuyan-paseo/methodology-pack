@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "iwork-zentao-cdp-api",
+  "name": "云工作台(iwork)禅道任务后端接口与CDP直调经验",
+  "category": "browser",
+  "summary": "通过已开启 9222 CDP 的 Chrome 内存会话直连云工作台后端网关接口，零明文凭据导出完成禅道任务查询、改标题、任意日期工时申报及发布审批。",
+  "status": "active",
+  "platforms": [
+    "windows"
+  ],
+  "fingerprints": {
+    "executables": [
+      "chrome.exe",
+      "node"
+    ],
+    "windowTitles": [
+      "云工作台-任务",
+      "云工作台"
+    ],
+    "detectCommands": [
+      "Invoke-RestMethod -Uri http://127.0.0.1:9222/json/list"
+    ]
+  },
+  "notFor": [
+    "严禁打印、落盘或向聊天输出 localStorage 中的 jwt/token 或 Cookie 明文",
+    "未经用户确认禁止直接将任务状态置为已发布(会锁定不可修改并触发工时审批流)"
+  ],
+  "scripts": [],
+  "updatedAt": "2026-12-25T11:58:00+08:00"
+}
