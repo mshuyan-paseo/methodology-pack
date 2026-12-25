@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dingtalk-dws-cli",
+  "name": "DingTalk Workspace CLI (dws)",
+  "category": "cli",
+  "summary": "钉钉官方 AI 调度与办公命令行工具 dws（DingTalk Workspace CLI），用于替代桌面 GUI 直接读写钉钉消息、通讯录、文档、附件等",
+  "status": "active",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "versionRange": ">=1.0.0",
+  "fingerprints": {
+    "executables": [
+      "dws.exe",
+      "dws"
+    ],
+    "detectCommands": [
+      "Get-Command dws -ErrorAction SilentlyContinue | Format-List Name, Source",
+      "dws --version"
+    ]
+  },
+  "notFor": [
+    "不要用于阿里云 DMS（Data Management Service），dws 仅用于钉钉生态操作",
+    "dws 仅在已安装且已登录的主机上可用（若当前 Linux 容器内未安装，可通过已安装主机如公司-pc 的命令工具或执行会话调用）"
+  ],
+  "scripts": [],
+  "updatedAt": "2026-12-25T03:11:00Z"
+}

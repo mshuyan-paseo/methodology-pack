@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "hostId": "company-pc",
+  "displayName": "公司-pc",
+  "serverId": "srv_nrFyUful_SWy",
+  "os": "windows",
+  "hasEvolver": false,
+  "updatedAt": "2026-12-25T03:11:00Z",
+  "tools": [
+    {
+      "toolId": "dingtalk-dws-cli",
+      "status": "preferred",
+      "version": "v1.0.73",
+      "entrypoint": "dws",
+      "notes": "已加入 User PATH 并完成 OAuth 授权登录，可直接通过 dws 执行钉钉通讯录、单聊/群聊消息、附件下载、文档、钉盘等操作；禁止在 dws 支持的场景下绕路操作钉钉桌面 GUI。",
+      "verifiedAt": "2026-12-25T03:11:00Z",
+      "recordedByHost": "srv_q6h9fRcT5zn1"
+    }
+  ]
+}
