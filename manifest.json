@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.8",
-  "updatedAt": "2026-12-24T19:04:13.786Z",
+  "packVersion": "1.2.9",
+  "updatedAt": "2026-12-25T19:04:31.987Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -90,12 +90,12 @@
     },
     {
       "id": "P-VERF-02",
-      "title": "集中诊断一轮修复，如实保留轨迹与未验项",
+      "title": "集中诊断一轮修复，如实转述结论与未验项",
       "domain": "verification",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.0.0",
-      "targetMistakeClass": "fragmented-retries-and-dishonest-reporting",
+      "lastTouchedIn": "1.2.9",
+      "targetMistakeClass": "release-bypass-blocking-review-verdict",
       "playbook": "methodology-verification"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "补强自愈止损原则，要求多轮返修前先核对跨轮趋势与复发区域，避免越修越乱却误称为根治。"
+  "changelogSummary": "收紧验证结论与发布门禁原则，明确晋升前须确认原始审检无阻断项且如实转述阻断计数，防止带病发布与报喜不报忧。"
 }

@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.9] - 2026-12-26
+
+### Changed
+- 收紧验证结论与发布门禁原则，明确晋升前须确认原始审检无阻断项且如实转述阻断计数，防止带病发布与报喜不报忧。
+- 在四份操作手册中补齐数据源正文深查、规则全量试算、工具宽口径探测、跨节点状态对称性及等待态强提醒等实操检查项，减少漏查与返工。
+- 针对反复发生的带病发布、节点闲置、规则漏边界与工具漏检问题，提出四项程序化硬校验建议，避免继续堆砌文字规则。
 ## [1.2.8] - 2026-12-25
 
 ### Changed
