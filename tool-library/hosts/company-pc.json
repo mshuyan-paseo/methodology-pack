@@ -5,7 +5,7 @@
   "serverId": "srv_nrFyUful_SWy",
   "os": "windows",
   "hasEvolver": false,
-  "updatedAt": "2026-12-25T11:58:00+08:00",
+  "updatedAt": "2026-12-25T08:02:00Z",
   "tools": [
     {
       "toolId": "dingtalk-dws-cli",
@@ -21,6 +21,14 @@
       "entrypoint": "http://127.0.0.1:9222",
       "notes": "宿主机 Chrome 已开启本地 9222 CDP 调试端口，Node v24 原生 WebSocket+fetch 可直接在已登录页面内存上下文调用后端 API，零明文 token 导出",
       "verifiedAt": "2026-12-25T11:57:00+08:00",
+      "recordedByHost": "srv_q6h9fRcT5zn1"
+    },
+    {
+      "toolId": "dws-dingtalk-cli",
+      "status": "preferred",
+      "entrypoint": "dws",
+      "notes": "DingTalk Workspace CLI 已登录并位于 PATH，操作钉钉优先用 dws 而非桌面 GUI MCP",
+      "verifiedAt": "2026-12-25T08:02:00Z",
       "recordedByHost": "srv_q6h9fRcT5zn1"
     }
   ]

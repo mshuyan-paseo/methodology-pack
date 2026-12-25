@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "dws-dingtalk-cli",
+  "name": "DingTalk Workspace CLI (dws)",
+  "category": "cli",
+  "summary": "使用已登录的 DingTalk Workspace CLI (dws) 读取钉钉通讯录、单聊/群聊记录、搜索消息、查看听记并递归下载钉盘/聊天文件夹，替代低效的桌面 GUI 截图点击。",
+  "status": "active",
+  "platforms": [
+    "windows"
+  ],
+  "fingerprints": {
+    "executables": [
+      "dws.exe",
+      "dws"
+    ],
+    "detectCommands": [
+      "Get-Command dws*",
+      "dws --help"
+    ]
+  },
+  "notFor": [
+    "不要跳过 dws 去用桌面 GUI MCP（如 windows_mcp / dsh_cua / computer 截图点击）读钉钉聊天记录、查通讯录、拉钉盘文件或查听记；仅当 dws 接口确实缺失或需人工交互时才回退界面操作。"
+  ],
+  "scripts": [],
+  "updatedAt": "2026-12-25T08:02:00Z"
+}
