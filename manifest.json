@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.9",
-  "updatedAt": "2026-12-25T19:04:31.987Z",
+  "packVersion": "1.2.10",
+  "updatedAt": "2026-12-25T19:31:37.002Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -132,9 +132,9 @@
       "id": "P-COLL-02",
       "title": "坚守用户显式约束与交互约定",
       "domain": "collaboration",
-      "status": "probation",
+      "status": "active",
       "introducedIn": "1.1.0",
-      "lastTouchedIn": "1.2.7",
+      "lastTouchedIn": "1.2.10",
       "targetMistakeClass": "unilateral-constraint-deviation-and-repeat-drift",
       "playbook": "methodology-collaboration"
     }
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "收紧验证结论与发布门禁原则，明确晋升前须确认原始审检无阻断项且如实转述阻断计数，防止带病发布与报喜不报忧。"
+  "changelogSummary": "将“坚守用户显式约束与交互约定”由观察期正式转正为常驻原则，巩固零偏离、零覆写的协作表现。"
 }

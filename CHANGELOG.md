@@ -5,6 +5,11 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.10] - 2026-12-26
+
+### Changed
+- 将“坚守用户显式约束与交互约定”由观察期正式转正为常驻原则，巩固零偏离、零覆写的协作表现。
+- 针对外部服务断连后反复重试与交付自查缺失两类高频问题，改为提出自动熔断与交付前校验机制，不再堆砌无效文字规则。
 ## [1.2.9] - 2026-12-26
 
 ### Changed
