@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.10",
-  "updatedAt": "2026-12-25T19:31:37.002Z",
+  "packVersion": "1.2.11",
+  "updatedAt": "2026-12-26T20:06:11.690Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -114,8 +114,8 @@
       "domain": "safety",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.2.6",
-      "targetMistakeClass": "unconfirmed-cross-session-deletion-scope",
+      "lastTouchedIn": "1.2.11",
+      "targetMistakeClass": "scope-creep-secret-leak-or-unsafe-side-effect",
       "playbook": "methodology-collaboration"
     },
     {
@@ -161,5 +161,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "将“坚守用户显式约束与交互约定”由观察期正式转正为常驻原则，巩固零偏离、零覆写的协作表现。"
+  "changelogSummary": "精简安全边界核心原则表述，将操作细则统一收口至协作安全手册，保持常驻规则简洁易记。"
 }

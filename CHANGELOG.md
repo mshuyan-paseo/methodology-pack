@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.11] - 2026-12-27
+
+### Changed
+- 精简安全边界核心原则表述，将操作细则统一收口至协作安全手册，保持常驻规则简洁易记。
+- 重构并去重四份深度操作手册，把近一周零散追加的十余个小节归并入主流程，消除重复条款。
+- 在架构与验证手册补齐两项新防线：消费上游状态信号前须拆解子语义防整桶误映射，界面改造前须核对既有视觉基线并区分点击热区与可见尺寸。
+- 针对反复复发的无效重试、多轮返修不收敛、阻断强行发布与高危删除，补充 4 项程序级自动拦截与调度门禁建议。
 ## [1.2.10] - 2026-12-26
 
 ### Changed
