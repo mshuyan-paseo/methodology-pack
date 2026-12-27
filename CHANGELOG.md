@@ -5,6 +5,14 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.12] - 2026-12-27
+
+### Added
+- 新增核心原则 `P-ARCH-04 先定归属再写，文件按职责拆分`，要求新增功能、扩展已有文件或派单前先按职责确定文件归属，单文件单一职责，大文件扩展前先原样拆分再追加。
+
+### Changed
+- 强化 `P-COLL-02` 反模式表述，明确禁止在未获同意时自行取消或缩减已有功能。
+
 ## [1.2.11] - 2026-12-27
 
 ### Changed
