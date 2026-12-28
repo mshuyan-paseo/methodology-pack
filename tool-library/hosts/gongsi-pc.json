@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "hostId": "gongsi-pc",
+  "displayName": "公司-pc",
+  "serverId": "srv_nrFyUful_SWy",
+  "os": "windows",
+  "hasEvolver": false,
+  "updatedAt": "2026-12-28T05:56:37.391Z",
+  "tools": [
+    {
+      "toolId": "gitnexus-cli",
+      "status": "degraded",
+      "version": "1.6.12",
+      "entrypoint": "gitnexus（npm 全局）",
+      "notes": "图查询可用；FTS/VECTOR 扩展下载 404，概念搜索不可用。已注册 10 个仓：5 个七星云索引包 + 5 个 ma-0404 老项目仓（索引外置于设备管理工作区 .work/gitnexus-index）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "toolId": "uv-python-with",
+      "status": "available",
+      "version": "uv 0.13.7",
+      "entrypoint": "uv run --no-project --with pymupdf --with openpyxl python",
+      "notes": "系统 Python 由 uv 管理禁止 pip 安装；临时依赖方式实测可读 PDF/Excel，输出中文需 PYTHONIOENCODING=utf-8",
+      "verifiedAt": "2026-12-28"
+    }
+  ]
+}

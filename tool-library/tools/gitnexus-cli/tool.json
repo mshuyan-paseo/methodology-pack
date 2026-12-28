@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "gitnexus-cli",
+  "name": "GitNexus CLI（代码知识图谱）",
+  "category": "cli",
+  "summary": "把代码仓分析成图数据库（符号/调用/路由/注入/消息队列），支持 context、impact、trace、cypher 查询；也能注册他人导出的 .gitnexus 索引包（无源码）。适合做架构梳理、调用链与外部依赖实证。",
+  "status": "active",
+  "platforms": [
+    "windows"
+  ],
+  "versionRange": "1.6.12",
+  "fingerprints": {
+    "executables": [
+      "gitnexus"
+    ],
+    "packages": [
+      "gitnexus"
+    ],
+    "detectCommands": [
+      "gitnexus --version",
+      "gitnexus list",
+      "gitnexus doctor"
+    ]
+  },
+  "notFor": [
+    "不要用 gitnexus setup 或 analyze 默认模式直接对共享资料目录运行：会往源码目录写 .gitnexus、AGENTS.md、CLAUDE.md、skills",
+    "不要在由 uv 管理的系统 Python 上 pip install（被 PEP 668 拒绝）；需要 PDF/Excel 库时用 uv run --no-project --with pymupdf --with openpyxl python ..."
+  ],
+  "scripts": [],
+  "updatedAt": "2026-12-28"
+}

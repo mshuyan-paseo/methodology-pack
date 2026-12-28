@@ -1,0 +1,5 @@
+1) 注册外部索引包（含 .gitnexus/ 与 register.sh 的 zip）：解压到独立目录 → 把 .gitnexus/meta.json 与 gitnexus.json 的 repoPath/storagePath 改成解压目录（用 Python 写回、不带 BOM；Windows PowerShell 5 的 Set-Content -Encoding UTF8 会加 BOM，导致报 gitnexus.json is not valid JSON）→ gitnexus index --allow-non-git <dir>。
+2) 分析无 .git 的源码快照且不污染源码目录：设 GITNEXUS_STORAGE_ROOT=<外置索引目录>，执行 gitnexus analyze <src> --skip-git --index-only --name <别名>；约 1900 个 Java 文件 90 秒。
+3) 常用查询：gitnexus context --repo <别名> <类名>（精确文件/行号/上下游）；gitnexus cypher --repo <别名> 'MATCH (n) RETURN label(n) AS kind, count(*) AS c ORDER BY c DESC'；关系统一为 CodeRelation，类型在 r.type（CALLS/IMPORTS/INJECTS/HANDLES_ROUTE/ACCESSES/PUBLISHES_TO/CONSUMES_FROM 等）；Route 节点=HTTP 接口，Destination 节点=MQ 队列。
+4) 已知限制：LadybugDB 0.18.x 的 FTS/VECTOR 扩展在 win_amd64 下载返回 404，gitnexus query（概念搜索）不可用，改用 cypher 的 CONTAINS 过滤或 context；processes 有截断，没查到流程不等于代码路径不存在。
+5) 中文 .ps1 脚本在 Windows PowerShell 5 下必须存成 UTF-8 带 BOM，否则按 GBK 解析报语法错。
