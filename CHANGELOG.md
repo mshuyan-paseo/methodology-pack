@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.13] - 2026-12-29
+
+### Changed
+- 收紧验收原则，要求在真实主入口与目标端验证可见结果，并对照上一基线防假绿和测试缩水。
+- 完善契约原则，改共享结构前先查下游严格校验，禁止凭相近名称把多义信号整桶误映射。
+- 在验证、架构与协作手册补充跨端诊断取证、按功能域分工交接及待拍板交互触达检查项。
+- 针对测试基线缩水、下游契约冲突、无证据盲改和纯文本漏发确认卡提出四项自动化拦截建议。
 ## [1.2.12] - 2026-12-27
 
 ### Added

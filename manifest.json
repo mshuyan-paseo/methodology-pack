@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.12",
-  "updatedAt": "2026-12-27T09:54:00.000Z",
+  "packVersion": "1.2.13",
+  "updatedAt": "2026-12-28T19:03:46.642Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -64,8 +64,8 @@
       "domain": "architecture",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.2.0",
-      "targetMistakeClass": "contract-and-compatibility-baseline-drift",
+      "lastTouchedIn": "1.2.13",
+      "targetMistakeClass": "shared-contract-breaking-strict-downstream-and-coarse-mapping",
       "playbook": "methodology-architecture"
     },
     {
@@ -90,12 +90,12 @@
     },
     {
       "id": "P-VERF-01",
-      "title": "真实门禁绑定当前内容，禁止过期证明冒充",
+      "title": "真实门禁绑定当前内容，对照基线防假绿",
       "domain": "verification",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.2.2",
-      "targetMistakeClass": "proxy-signal-and-stale-build-verification-gap",
+      "lastTouchedIn": "1.2.13",
+      "targetMistakeClass": "unverified-baseline-and-false-green-tests",
       "playbook": "methodology-verification"
     },
     {
@@ -171,5 +171,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "新增 P-ARCH-04 文件职责归属与拆分原则，并在 P-COLL-02 反模式补充禁止自行取消或缩减已有功能。"
+  "changelogSummary": "收紧验收原则，要求在真实主入口与目标端验证可见结果，并对照上一基线防假绿和测试缩水。"
 }
