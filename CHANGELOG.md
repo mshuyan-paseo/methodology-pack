@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.14] - 2026-12-30
+
+### Changed
+- 微调交互约束原则，明确严守范围与当前目录边界、确认备注含疑问时先答后做，避免擅自扩写和盲目执行。
+- 补充协作操作细则，要求决策交互预留中性讨论出口且不捆绑选择与执行，排查含凭据配置时只输出白名单字段或递归脱敏。
+- 补充诊断操作细则，要求架构选型与长任务收尾前实时核查权威清单和上游状态，减少凭旧记忆误判。
 ## [1.2.13] - 2026-12-29
 
 ### Changed

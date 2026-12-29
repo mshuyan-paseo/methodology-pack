@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.13",
-  "updatedAt": "2026-12-28T19:03:46.642Z",
+  "packVersion": "1.2.14",
+  "updatedAt": "2026-12-29T19:03:58.089Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -144,8 +144,8 @@
       "domain": "collaboration",
       "status": "active",
       "introducedIn": "1.1.0",
-      "lastTouchedIn": "1.2.12",
-      "targetMistakeClass": "unilateral-constraint-deviation-and-repeat-drift",
+      "lastTouchedIn": "1.2.14",
+      "targetMistakeClass": "unilateral-scope-expansion-and-remark-override",
       "playbook": "methodology-collaboration"
     }
   ],
@@ -171,5 +171,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "收紧验收原则，要求在真实主入口与目标端验证可见结果，并对照上一基线防假绿和测试缩水。"
+  "changelogSummary": "微调交互约束原则，明确严守范围与当前目录边界、确认备注含疑问时先答后做，避免擅自扩写和盲目执行。"
 }
