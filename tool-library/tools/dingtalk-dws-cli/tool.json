@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "dingtalk-dws-cli",
-  "name": "DingTalk Workspace CLI (dws)",
+  "name": "钉钉 DWS CLI（DingTalk Workspace CLI）",
   "category": "cli",
-  "summary": "钉钉官方工作台 CLI，支持免界面直接查询通讯录、活跃会话、单聊/群聊完整历史消息与消息检索。",
+  "summary": "钉钉官方命令行工具，已登录用户身份。可发单聊/群聊消息、查通讯录、日程、待办、文档、审批等。发消息优先用它，不要走钉钉图形界面（锁屏时界面操作必败）。",
   "status": "active",
   "platforms": [
     "windows",
@@ -24,15 +24,17 @@
       "Get-Command dws -ErrorAction SilentlyContinue | Format-List Name, Source",
       "dws --version",
       "Get-Command dws",
-      "dws profile list"
+      "dws profile list",
+      "dws --help"
     ]
   },
   "notFor": [
     "不要用于阿里云 DMS（Data Management Service），dws 仅用于钉钉生态操作",
     "dws 仅在已安装且已登录的主机上可用（若当前 Linux 容器内未安装，可通过已安装主机如公司-pc 的命令工具或执行会话调用）",
     "严禁在未确认用户授权时加 --yes 发送/撤回/删除钉钉消息",
-    "不要用于非钉钉软件操作"
+    "不要用于非钉钉软件操作",
+    "未获用户明确授权的对外发送：+dm/+send-to-group/+broadcast 都会真实发出"
   ],
   "scripts": [],
-  "updatedAt": "2026-12-25T11:58:00+08:00"
+  "updatedAt": "2026-12-29T15:51:01.759Z"
 }

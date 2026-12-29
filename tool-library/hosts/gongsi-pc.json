@@ -5,7 +5,7 @@
   "serverId": "srv_nrFyUful_SWy",
   "os": "windows",
   "hasEvolver": false,
-  "updatedAt": "2026-12-28T05:56:37.391Z",
+  "updatedAt": "2026-12-29T15:51:01.761Z",
   "tools": [
     {
       "toolId": "gitnexus-cli",
@@ -22,6 +22,13 @@
       "entrypoint": "uv run --no-project --with pymupdf --with openpyxl python",
       "notes": "系统 Python 由 uv 管理禁止 pip 安装；临时依赖方式实测可读 PDF/Excel，输出中文需 PYTHONIOENCODING=utf-8",
       "verifiedAt": "2026-12-28"
+    },
+    {
+      "toolId": "dingtalk-dws-cli",
+      "status": "preferred",
+      "entrypoint": "dws",
+      "notes": "已在 PATH；2026-12-29 实测 +dm 发送与 +search-msg 回读均成功",
+      "verifiedAt": "2026-12-29"
     }
   ]
 }
