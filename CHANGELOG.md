@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.15] - 2026-12-31
+
+### Changed
+- 微调验收原则与核验手册，明确改版须实测关键状态并重跑既有回归，防止自选子集漏掉历史交互回退。
+- 微调协作原则与沟通手册，明确汇报和交互卡片须遵循用户约定语言，避免因误用外语造成理解障碍。
+- 补充排查手册的核源与实测清单，要求派单常量先查权威定义、推翻他人结论前先做全链路复现。
+- 针对重复无效重试、漏跑回归和凭记忆写契约等高频失误，提出自动化门禁与拦截建议，减少文字规则反复失守。
 ## [1.2.14] - 2026-12-30
 
 ### Changed

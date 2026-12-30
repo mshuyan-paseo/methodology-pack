@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.14",
-  "updatedAt": "2026-12-29T19:03:58.089Z",
+  "packVersion": "1.2.15",
+  "updatedAt": "2026-12-30T19:05:25.676Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -94,8 +94,8 @@
       "domain": "verification",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.2.13",
-      "targetMistakeClass": "unverified-baseline-and-false-green-tests",
+      "lastTouchedIn": "1.2.15",
+      "targetMistakeClass": "redesign-regression-and-partial-verification",
       "playbook": "methodology-verification"
     },
     {
@@ -144,8 +144,8 @@
       "domain": "collaboration",
       "status": "active",
       "introducedIn": "1.1.0",
-      "lastTouchedIn": "1.2.14",
-      "targetMistakeClass": "unilateral-scope-expansion-and-remark-override",
+      "lastTouchedIn": "1.2.15",
+      "targetMistakeClass": "user-language-mismatch-in-reporting",
       "playbook": "methodology-collaboration"
     }
   ],
@@ -171,5 +171,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "微调交互约束原则，明确严守范围与当前目录边界、确认备注含疑问时先答后做，避免擅自扩写和盲目执行。"
+  "changelogSummary": "微调验收原则与核验手册，明确改版须实测关键状态并重跑既有回归，防止自选子集漏掉历史交互回退。"
 }
