@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.15",
-  "updatedAt": "2026-12-30T19:05:25.676Z",
+  "packVersion": "1.2.16",
+  "updatedAt": "2026-12-31T19:04:10.266Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -104,8 +104,8 @@
       "domain": "verification",
       "status": "active",
       "introducedIn": "1.0.0",
-      "lastTouchedIn": "1.2.9",
-      "targetMistakeClass": "release-bypass-blocking-review-verdict",
+      "lastTouchedIn": "1.2.16",
+      "targetMistakeClass": "acceptance-overlooking-disclosed-gaps",
       "playbook": "methodology-verification"
     },
     {
@@ -171,5 +171,5 @@
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
     }
   ],
-  "changelogSummary": "微调验收原则与核验手册，明确改版须实测关键状态并重跑既有回归，防止自选子集漏掉历史交互回退。"
+  "changelogSummary": "收紧验收核查原则，要求放行前逐条处置执行报告中披露的未实现项与未验项，防止带着已知缺口误判通过。"
 }

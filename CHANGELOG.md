@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.16] - 2027-01-01
+
+### Changed
+- 收紧验收核查原则，要求放行前逐条处置执行报告中披露的未实现项与未验项，防止带着已知缺口误判通过。
+- 补充安全协作手册的凭据整体脱敏与输出前零明文复核步骤，避免窄正则漏掉多段密钥造成明文泄漏。
+- 补充架构设计手册的协议升级存量样本无损校验与复杂方案先降维复用的要求，减少重构中途返工。
+- 补充验证手册的独立隔离审查、全通道入口矩阵与动态交互体感核验，避免同会话自审误判清零和漏修旁路。
 ## [1.2.15] - 2026-12-31
 
 ### Changed
