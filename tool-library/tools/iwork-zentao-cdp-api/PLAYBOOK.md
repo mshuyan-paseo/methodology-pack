@@ -28,6 +28,7 @@
    - Body：`{ businessProjectId, scrumItemId, loginName, businessProjectName, type: "TASK" }`
    - 必须先确认 `actualHours > 0` 且已改状态为已发布，再调用此接口；调用后回读 `item/query` 校验 `processInstanceId` 非空。
 
-## 强制安全与幂等护栏
+## 强制安全、幂等与收尾截图规范
 - 写入前先查 `item/query` 校验 `predictHours`、日期、状态，先查 `GET /api/scrum/working-hour` 防止重复叠加申报。
-- 写入后必须回读 `item/query` 与 `working-hour` 确认真实落库，并在需要时调用 CDP `Page.reload` 刷新前端显示。
+- 写入后必须回读 `item/query` 与 `working-hour` 确认真实落库。
+- **用户显式收尾要求（每次必做）**：工时申报/发布完成后，须刷新任务列表页，确保「与我相关」已勾选「我负责的」（使本人本周任务位于第 1 页且无下拉遮挡），通过 CDP `Page.captureScreenshot` 截取清晰 PNG 列表图并用 `read_file` 复核画面后，以 POSIX 本机路径图片与链接交付给用户确认。

@@ -3,7 +3,7 @@
   "id": "iwork-zentao-cdp-api",
   "name": "云工作台(iwork)禅道任务后端接口与CDP直调经验",
   "category": "browser",
-  "summary": "通过已开启 9222 CDP 的 Chrome 内存会话直连云工作台后端网关接口，支持钉钉快捷重登及零明文凭据导出完成禅道任务查询、改标题、任意日期工时申报及发布审批。",
+  "summary": "通过已开启 9222 CDP 的 Chrome 内存会话直连云工作台后端网关接口，支持钉钉快捷重登、零明文凭据导出完成禅道任务查询/改标题/任意日期工时申报/发布审批，并在完成后自动截列表图交付。",
   "status": "active",
   "platforms": [
     "windows"
@@ -27,5 +27,5 @@
     "严禁打印、落盘或向聊天输出 localStorage 中的 jwt/token、URL 回调 token 或 Cookie 明文"
   ],
   "scripts": [],
-  "updatedAt": "2026-12-31T14:32:00+08:00"
+  "updatedAt": "2026-12-31T14:42:00+08:00"
 }
