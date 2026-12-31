@@ -7,18 +7,24 @@
   - `QFCSid`: `userinfo.systemId`
   - `lang`: `"zh-cn"`，`userAgent`: `"pc"`，`content-type`: `"application/json"`
 
+## 会话过期自动续登（已实测）
+- 若页面跳到统一认证登录页（Keycloak/IAM）：通过 CDP 点击 `#social-dingtalk`（钉钉登录）。
+- 跳到钉钉统一身份认证页后，若桌面钉钉客户端已登录，页面会自动显示当前用户并呈现 `.app-page-curr .module-confirm-button`（「立即登录」）；点击该按钮（若出授权同意页则点「同意」），约 2～3 秒即可自动回跳工作台并写入新 `jwt`（轮询时严禁打印带 `token=` 的回跳 URL 原文，只判断 `location.pathname` 与 `Boolean(jwt)`）。
+
 ## 已实测跑通的接口契约（前缀均为 `<apigw-origin>/api/collaboration-center`）
-1. **查询单条任务详情**：`POST /api/scrum/item/query`
+1. **拉取任务列表**：`POST /api/scrum/item/list`
+   - Body：`{ businessProjectId, itemType: "TASK", itemSubTypes: ["TASK_GENERAL", "TASK_DAILY"], pageNum, pageSize }`（可在结果中按 `assignedUserId` 筛选本人任务）
+2. **查询单条任务详情**：`POST /api/scrum/item/query`
    - Body：`{ businessProjectId, itemId, type: "TASK", templateType: "GENERAL" }`
-2. **修改任务标题或状态**：`POST /api/scrum/item/edit`
+3. **修改任务标题或状态**：`POST /api/scrum/item/edit`
    - 关键约束：**必须传 `changeProperty`**，否则接口返回 `200 success` 但不更新字段！
    - 改标题：`{ businessProjectId, itemId, sprintId: null, changeProperty: "subject", subject: "<新标题>" }`
    - 改状态：`{ businessProjectId, itemId, sprintId: null, changeProperty: "statusId", statusId: <目标状态ID> }`（先通过 `GET /api/status/list/flow?businessProjectId=<pid>&itemType=TASK&itemSubType=TASK_GENERAL` 查询枚举，完成态对应 `type: "done"` / 名称「已发布」）
-3. **查询任务工时明细**：`GET /api/scrum/working-hour?type=task&scrumItemId=<itemId>&businessProjectId=<pid>`
-4. **申报/新建工时（无前端日期选择器限制）**：`POST /api/scrum/working-hour`
+4. **查询任务工时明细**：`GET /api/scrum/working-hour?type=task&scrumItemId=<itemId>&businessProjectId=<pid>`
+5. **申报/新建工时（无前端日期选择器限制）**：`POST /api/scrum/working-hour`
    - Body：`{ date: "YYYY-MM-DD 00:00:00", workDescription, consumeHours, remarks: "", applicantUserId, applicantUserName, businessProjectId, scrumItemId, type: "task" }`
    - 说明：前端日历通过 `GET /api/scrum/working-hour/getWorkingDayRange` 限制可选日期，但后端接口直接接受历史日期，无需先填近日期再走批量更新日期。
-5. **置为已发布后触发工时审批流**：`POST /api/workflow/batchWorkHourApplyWork`
+6. **置为已发布后触发工时审批流**：`POST /api/workflow/batchWorkHourApplyWork`
    - Body：`{ businessProjectId, scrumItemId, loginName, businessProjectName, type: "TASK" }`
    - 必须先确认 `actualHours > 0` 且已改状态为已发布，再调用此接口；调用后回读 `item/query` 校验 `processInstanceId` 非空。
 

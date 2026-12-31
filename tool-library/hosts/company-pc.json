@@ -5,7 +5,7 @@
   "serverId": "srv_nrFyUful_SWy",
   "os": "windows",
   "hasEvolver": false,
-  "updatedAt": "2026-12-25T08:02:00Z",
+  "updatedAt": "2026-12-31T14:32:00+08:00",
   "tools": [
     {
       "toolId": "dingtalk-dws-cli",
@@ -19,8 +19,8 @@
       "toolId": "iwork-zentao-cdp-api",
       "status": "preferred",
       "entrypoint": "http://127.0.0.1:9222",
-      "notes": "宿主机 Chrome 已开启本地 9222 CDP 调试端口，Node v24 原生 WebSocket+fetch 可直接在已登录页面内存上下文调用后端 API，零明文 token 导出",
-      "verifiedAt": "2026-12-25T11:57:00+08:00",
+      "notes": "宿主机 Chrome 已开启本地 9222 CDP 调试端口，支持免点击直调后端 API 及登录过期时通过钉钉一键快捷登录自动续期",
+      "verifiedAt": "2026-12-31T14:32:00+08:00",
       "recordedByHost": "srv_q6h9fRcT5zn1"
     },
     {
