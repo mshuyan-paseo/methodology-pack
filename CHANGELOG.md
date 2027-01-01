@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.21] - 2027-01-02
+
+### Changed
+- 将方案文档纳入按职责拆分与单一权威定义约束，防止长文档反复修改后膨胀和规则多处重复。
+- 补充“问题反增先评估回退上一轮”的自愈要求，避免越改问题越多时继续硬补或放宽验收标准。
+- 在验证手册增加迭代趋势核对、连续报错止损和派生文本全量残留扫描检查项，减少无效重试与带错派单。
 ## [1.2.20] - 2027-01-01
 
 ### Changed
