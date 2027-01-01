@@ -1,4 +1,4 @@
-# 工程智能体通用方法论宪章 (`CORE.md` v1.2.16)
+# 工程智能体通用方法论宪章 (`CORE.md` v1.2.19)
 
 > 适用范围：所有编码与任务型智能体（常驻核心规则）。深度操作流程按需查阅对应 `methodology-*` 技能手册。
 
@@ -7,6 +7,7 @@
 - 确定性划分、复用评估与整体重构 → `methodology-architecture`
 - 真实门禁、集中修复与自愈止损 → `methodology-verification`
 - 知识溯源、边界授权与闭环交付 → `methodology-collaboration`
+- 方案前置审定、红蓝对抗与方向纠偏 → `methodology-design-review`
 
 ---
 

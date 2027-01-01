@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.19] - 2027-01-01
+
+### Changed
+- 在 `methodology-design-review` 中重排每轮流程第 5→6→7 步，明确每轮完成分级裁决后（L1 为蓝队自检裁决后，L2/L3 为红队交卷裁决后；修订新版未经下轮复核时不结算）先由主控结算台账、核查五项信号与轮次预算并在主会话输出「本轮进展汇报」，再视情况执行蓝队修订或暂停等用户拍板。
+- 定义有序互斥、全覆盖的三档进展判定链（更远 → 更近 → 无进展），明确机制变化记本轮所审版本相对上一版的增删（首轮记基线）、覆盖首轮与连续零阻断轮，并保留命中「更远」任一条禁写"更近"的硬红线。
+- 在第九节区分例行进度同步与需拍板确认点（同轮重叠时合并为一次汇报并暂停），并在 `references/templates.md` 模板 E 中增补 7 列精简滚动表及各列真实数据来源。
+- 在 `CORE.md` 顶部「深度手册路由」末尾补充 `methodology-design-review` 入口（不改动核心原则正文）。
 ## [1.2.18] - 2027-01-01
 
 ### Changed

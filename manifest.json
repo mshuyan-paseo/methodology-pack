@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.18",
-  "updatedAt": "2027-01-01T16:30:00.000Z",
+  "packVersion": "1.2.19",
+  "updatedAt": "2027-01-01T18:00:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -176,5 +176,5 @@
       "description": "Use when a design or plan must be made stable, reliable and precise before implementation - pinning the design at contract-and-invariant altitude, running isolated red-team rounds against a separate blue-team author, classifying every finding by level and origin so only blocking design defects reset convergence, turning implementation details into acceptance tests, and detecting wrong direction from a mechanism ledger instead of self-reflection. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "重写红蓝对抗审方案手册的收敛机制：方案限定在契约与不变量层，实现细节转验收项；按层级与来源分级，只有阻断性设计缺陷清零计数；用机制清单和五项客观信号识别方向错误，触发后白纸方向审并换新蓝队，设轮次预算检查点。"
+  "changelogSummary": "为 methodology-design-review 补齐主会话每轮进展汇报机制：重排每轮裁决→主控结算汇报→蓝队修订顺序，覆盖 L1/L2/L3 触发与确认点合并暂停；建立有序互斥的更远/更近/无进展判定链、明确已审版本机制变化与滚动表字段来源；同步在 CORE.md 深度手册路由补充入口。"
 }
