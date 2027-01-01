@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.19",
-  "updatedAt": "2027-01-01T18:00:00.000Z",
+  "packVersion": "1.2.20",
+  "updatedAt": "2027-01-01T18:45:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -176,5 +176,5 @@
       "description": "Use when a design or plan must be made stable, reliable and precise before implementation - pinning the design at contract-and-invariant altitude, running isolated red-team rounds against a separate blue-team author, classifying every finding by level and origin so only blocking design defects reset convergence, turning implementation details into acceptance tests, and detecting wrong direction from a mechanism ledger instead of self-reflection. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "为 methodology-design-review 补齐主会话每轮进展汇报机制：重排每轮裁决→主控结算汇报→蓝队修订顺序，覆盖 L1/L2/L3 触发与确认点合并暂停；建立有序互斥的更远/更近/无进展判定链、明确已审版本机制变化与滚动表字段来源；同步在 CORE.md 深度手册路由补充入口。"
+  "changelogSummary": "收紧设计审查与交互确认的主控自主决断边界：纯内部减法（限原蓝队同根因一次直接收口）、等价换抽象、首次发起白纸方向审与换蓝队由主控自主定夺并在例行汇报同步，明定第七节方向质疑入口与优先闸门，仅在开工/终审、影响用户可见行为或功能体验取舍、自主换路线后仍不收敛、提前转实证、突破约束或不可逆外部副作用时暂停交用户拍板；补充子方案职责不越界、超预算按第九节分流、原型断言有效性及选项卡片中性出口条件化。"
 }

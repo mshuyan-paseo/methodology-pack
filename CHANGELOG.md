@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.20] - 2027-01-01
+
+### Changed
+- 收紧 `methodology-design-review` 中主控与用户的确认边界：纯内部减法（限原蓝队同根因最多直接收口一次）、等价换抽象、首次发起白纸方向审与换蓝队由主控自主定夺并在每轮例行进展汇报中同步，不打断推进；明确第七节方向质疑入口与优先闸门，仅在开工/终审、影响用户可见行为或功能体验的产品取舍、自主换路线后仍不收敛、提前转实证、突破显式约束或涉及不可逆外部副作用时暂停交用户拍板。
+- 同步校准 `methodology-design-review` 第 1、2、4、6、7、8、9 节及 `references/templates.md`、`references/dispatch-notes.md`，补充子方案修订不得越界改写相邻子方案职责、超复杂度预算按第九节分流，并要求红队复核蓝队原型的覆盖面与断言有效性。
+- 在 `methodology-collaboration` 的确认与决策交互节增补与第九节对齐的主控自主决断分界线，并将选项卡片中性出口条件化为“仅在运行环境未内置中性退出入口时提供”。
 ## [1.2.19] - 2027-01-01
 
 ### Changed
