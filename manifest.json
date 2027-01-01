@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.16",
-  "updatedAt": "2026-12-31T19:04:10.266Z",
+  "packVersion": "1.2.17",
+  "updatedAt": "2027-01-01T01:45:16.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -169,7 +169,12 @@
       "name": "methodology-collaboration",
       "path": "skills/methodology-collaboration/SKILL.md",
       "description": "Use when managing knowledge provenance and progressive disclosure, guarding scope/credentials/side-effects, challenging flawed proposals constructively, or delivering end-to-end user workflows."
+    },
+    {
+      "name": "methodology-design-review",
+      "path": "skills/methodology-design-review/SKILL.md",
+      "description": "Use when a design or plan must be made stable, reliable and precise before implementation - selecting the expert roles it needs, running isolated red-team rounds against a separate blue-team author, gating every finding by value to avoid over-design, and ending only after three consecutive rounds find nothing worth fixing. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "收紧验收核查原则，要求放行前逐条处置执行报告中披露的未实现项与未验项，防止带着已知缺口误判通过。"
+  "changelogSummary": "新增多角色红蓝对抗审方案手册：先定专家角色、三方会话分离、逐条价值裁决，连续三轮无有价值修复点才结束，避免单轮自检误判清零。"
 }

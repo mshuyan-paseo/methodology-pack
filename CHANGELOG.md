@@ -5,6 +5,10 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.17] - 2027-01-01
+
+### Added
+- 新增 `methodology-design-review` 多角色红蓝对抗审方案手册：先按方案内容选定顶尖专家角色，主控裁决、蓝队作者、红队审查三方会话分离，每条发现先做价值裁决再决定是否修改，连续三轮且轮换视角均无有价值修复点才结束，不设轮数上限、不收敛即调整方向，避免单轮自检误判清零与过度设计。
 ## [1.2.16] - 2027-01-01
 
 ### Changed
