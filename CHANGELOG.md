@@ -5,6 +5,12 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.23] - 2027-01-02
+
+### Changed
+- 对 `methodology-diagnosis`、`methodology-architecture`、`methodology-verification`、`methodology-collaboration` 四份既有技能手册执行纯减法结构整合与瘦身收口：将各文件 `退出标准（自检清单）` 之后历次进化堆积的 12 个尾巴小节按主题归并回正文对应步骤，恢复统一清爽结构并将 `退出标准（自检清单）` 统一置于文末。
+- 消除文件内重复表述并完整保留全部硬约束、触发条件、先后顺序、反例与数值：合并 `methodology-collaboration` 中三处重复的凭据零原文保护/强制白名单解析/递归整值脱敏/失败封闭/输出前零明文复核防线及多处重复的交互触达、沟通语言与范围边界；合并 `methodology-verification` 中多处重复的基线回归、每轮复验后问题反增回退与连续返修前收敛止损、合入前独立对抗式差异评审、确定性失败与并发冲突二次止损及报告披露缺口闭环，并将超长条目拆分为清晰子项提升可读性；合并 `methodology-architecture` 中重复的上游信号拆解条款并保留方向调整/复用评估基线整合要求。
+- 厘清 `methodology-architecture` 与 `methodology-verification` 与 `methodology-design-review` 的职责边界：方案阶段的多轮红蓝对抗、方向纠偏与局部冻结精简为清晰单句指引，同时完整保留架构降维复用、方向/复用评估基线整合以及实现期合入前独立对抗式差异评审、独立隔离复审与全文件穷举等专属约束。
 ## [1.2.22] - 2027-01-02
 
 ### Changed
