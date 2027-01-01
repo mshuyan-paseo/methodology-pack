@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.17",
-  "updatedAt": "2027-01-01T01:45:16.000Z",
+  "packVersion": "1.2.18",
+  "updatedAt": "2027-01-01T16:30:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -173,8 +173,8 @@
     {
       "name": "methodology-design-review",
       "path": "skills/methodology-design-review/SKILL.md",
-      "description": "Use when a design or plan must be made stable, reliable and precise before implementation - selecting the expert roles it needs, running isolated red-team rounds against a separate blue-team author, gating every finding by value to avoid over-design, and ending only after three consecutive rounds find nothing worth fixing. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
+      "description": "Use when a design or plan must be made stable, reliable and precise before implementation - pinning the design at contract-and-invariant altitude, running isolated red-team rounds against a separate blue-team author, classifying every finding by level and origin so only blocking design defects reset convergence, turning implementation details into acceptance tests, and detecting wrong direction from a mechanism ledger instead of self-reflection. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "新增多角色红蓝对抗审方案手册：先定专家角色、三方会话分离、逐条价值裁决，连续三轮无有价值修复点才结束，避免单轮自检误判清零。"
+  "changelogSummary": "重写红蓝对抗审方案手册的收敛机制：方案限定在契约与不变量层，实现细节转验收项；按层级与来源分级，只有阻断性设计缺陷清零计数；用机制清单和五项客观信号识别方向错误，触发后白纸方向审并换新蓝队，设轮次预算检查点。"
 }

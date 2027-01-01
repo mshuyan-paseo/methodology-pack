@@ -5,6 +5,13 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.18] - 2027-01-01
+
+### Changed
+- 重写 `methodology-design-review` 的收敛与纠偏机制：方案只写决策、契约、不变量、状态归属与恢复路径，代码级细节改写成实现期验收项，避免审查面无限扩大导致长期无法收尾。
+- 每条发现标注层级（方向/设计/实现）、来源（原生/自生）与大白话后果，并给出按类型的默认裁决；只有阻断性设计缺陷清零计数，L2 连续 2 轮、L3 连续 3 轮无阻断即可收尾。
+- 用机制清单与五项客观信号（同区复发、自生阻断、机制净增、阻断不降、裁决零拒绝）替代主控自我反问来识别方向错误；触发后下一轮改为白纸方向审、换新蓝队，并增设同一方向满 4 轮的用户检查点与提前转实证出口。
+- 禁止以文档体积或行数作为质量门禁，原型须回答写明的问题并列出未覆盖路径，机械核对交由脚本。
 ## [1.2.17] - 2027-01-01
 
 ### Added
