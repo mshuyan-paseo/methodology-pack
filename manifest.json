@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.21",
-  "updatedAt": "2027-01-01T19:03:54.406Z",
+  "packVersion": "1.2.22",
+  "updatedAt": "2027-01-01T19:19:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -176,5 +176,5 @@
       "description": "Use when a design or plan must be made stable, reliable and precise before implementation - pinning the design at contract-and-invariant altitude, running isolated red-team rounds against a separate blue-team author, classifying every finding by level and origin so only blocking design defects reset convergence, turning implementation details into acceptance tests, and detecting wrong direction from a mechanism ledger instead of self-reflection. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "将方案文档纳入按职责拆分与单一权威定义约束，防止长文档反复修改后膨胀和规则多处重复。"
+  "changelogSummary": "为 methodology-design-review 补充已达标子板块局部冻结与定向复核边界，并按成因厘清新方向首轮原生/自生来源与切片独立记账口径。"
 }

@@ -5,6 +5,11 @@ All notable changes to `methodology-pack` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.22] - 2027-01-02
+
+### Changed
+- 在 `methodology-design-review` 第六、七节及 `references/templates.md`、`references/dispatch-notes.md` 补充已稳固板块局部冻结规则：独立子板块须先自身达到对应风险等级收敛条件（L1：1 轮无阻断；L2：连续 2 轮无阻断；L3：连续 3 轮不同视角无阻断并获相关角色签认，可在达标轮记录签认）方可标为「冻结（只读）」并保留其轮次、视角与签认；局部方向调整换新蓝队时只读提供冻结区契约与基线指纹；经主控逐行授权的引述同步行须由定向红队逐行核对并复核所涉接口边界，夹带实质改动或边界失配即自动解冻并全量复核；明确局部方向调整不含例行修订，换蓝队与计数清零后以受影响切片及其接口边界为独立记账口径（含首轮 r1 判定与 4 轮预算重算）。
+- 在 `methodology-design-review` 第四、五、七节按真实成因厘清来源口径：`原生` 含新方向首轮（r1）方案与既有基线源码的落地对接缺口，`自生` 含前几轮修订补丁或作者自行新增非必需机制（含 r1 初稿多余机制）带出的问题；第七节信号 2 保持无豁免生效（r1 基线对接缺口归 `原生` 不计入，r1 自增多余机制导致 ≥ 2 条真 `自生` 阻断仍当轮触发），并与第四节进展判定链对齐。
 ## [1.2.21] - 2027-01-02
 
 ### Changed
