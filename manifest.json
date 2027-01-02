@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.24",
-  "updatedAt": "2027-01-02T01:50:00.000Z",
+  "packVersion": "1.2.25",
+  "updatedAt": "2027-01-02T03:08:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -176,5 +176,5 @@
       "description": "Use when a design or plan must be made stable, reliable and precise before implementation - pinning the design at contract-and-invariant altitude, running isolated red-team rounds against a separate blue-team author, classifying every finding by level and origin so only blocking design defects reset convergence, turning implementation details into acceptance tests, and detecting wrong direction from a mechanism ledger instead of self-reflection. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "精修 methodology-design-review（并同步 dispatch-notes、templates 与 methodology-collaboration 单行口径）四处规则边界：禁止在编方案保留过时旧文或用超长括号补丁/叠写对照表隐藏复杂度；限定仅不改变契约/状态归属且不削弱断言强度、覆盖、夹具真实前提或真实入口的验收写法调整归实现级非阻断（掏空验收与虚假契约按设计级阻断）；划清非安全与数据保护类极低概率无损重试兜底（已存数据与在途未保存输入均不丢失）的自主删减边界与禁偷砍常规体验红线；限定第七节优先闸门按同一问题域触发，用户新拍板并入的独立需求按独立切片记账、互不冲抵重置。"
+  "changelogSummary": "根治 methodology-design-review（并同步 references/templates.md、references/dispatch-notes.md 与 methodology-collaboration）两类规则层根因：拆除自主换 1 次路线即强制发卡的过度敏感闸门，将每满 4 轮明确定性为主控强制止损自检点（先核对真实死胡同、不因满 4 轮本身发卡），将真实死胡同统一收口为同一核心问题域累计发起 2 次独立白纸方向审仍不收敛且须附冲突/阻塞证据与实质取舍方案，并确立纯技术手段禁发卡及存在未清阻断（含未经下轮红队复核核销的修订）禁提议跳过红队或主控代审两条硬红线；同时卡死主控裁决边界，严禁替蓝队指定新增内部函数名、内部字段名、回调签名或内部实现路线（既有基线/对外协议契约符号与用户显式指定名除外），并补齐省略第 4 步的前提与步骤 7 源码冲突回传复裁闭环。"
 }
