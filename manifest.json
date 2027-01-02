@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.23",
-  "updatedAt": "2027-01-01T19:40:00.000Z",
+  "packVersion": "1.2.24",
+  "updatedAt": "2027-01-02T01:50:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -176,5 +176,5 @@
       "description": "Use when a design or plan must be made stable, reliable and precise before implementation - pinning the design at contract-and-invariant altitude, running isolated red-team rounds against a separate blue-team author, classifying every finding by level and origin so only blocking design defects reset convergence, turning implementation details into acceptance tests, and detecting wrong direction from a mechanism ledger instead of self-reflection. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "对四个既有方法论技能执行纯减法瘦身与结构收口：归并全部文末补丁小节回正文并统一退出标准末位，消除文件内重复条款及与 methodology-design-review 的方案评审流程重影，完整保留既有硬约束、触发条件、反例与边界。"
+  "changelogSummary": "精修 methodology-design-review（并同步 dispatch-notes、templates 与 methodology-collaboration 单行口径）四处规则边界：禁止在编方案保留过时旧文或用超长括号补丁/叠写对照表隐藏复杂度；限定仅不改变契约/状态归属且不削弱断言强度、覆盖、夹具真实前提或真实入口的验收写法调整归实现级非阻断（掏空验收与虚假契约按设计级阻断）；划清非安全与数据保护类极低概率无损重试兜底（已存数据与在途未保存输入均不丢失）的自主删减边界与禁偷砍常规体验红线；限定第七节优先闸门按同一问题域触发，用户新拍板并入的独立需求按独立切片记账、互不冲抵重置。"
 }
