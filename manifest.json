@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "packVersion": "1.2.26",
-  "updatedAt": "2027-01-02T05:56:00.000Z",
+  "packVersion": "1.3.0",
+  "updatedAt": "2027-01-02T07:00:00.000Z",
   "coreBudget": {
     "maxChineseChars": 2200,
     "maxPrinciples": 15,
@@ -176,5 +176,5 @@
       "description": "Use when a design or plan must be made stable, reliable and precise before implementation - pinning the design at contract-and-invariant altitude, running isolated red-team rounds against a separate blue-team author, classifying every finding by level and origin so only blocking design defects reset convergence, turning implementation details into acceptance tests, and detecting wrong direction from a mechanism ledger instead of self-reflection. Also use whenever the user asks for a deep self-check and optimization (深度自检优化) of a plan."
     }
   ],
-  "changelogSummary": "完善 methodology-design-review 第七、九节及 references/dispatch-notes.md 的真实死胡同兜底与状态机闭环（同步精简 methodology-collaboration 第 43 行单一权威指针）：补全任一次白纸审证无解即停的触发条件与第 2 步对齐，将死胡同交用户取舍按优先级明确为首选围绕根本目标调整需求形态或换产品/交互思路（附防偷懒质量锚）、次选缩范围/松约束/明确降级、保底限定实证原型，衔接白纸审与主控双路径备选产出，并分流用户拍板改需求/约束/降级归零额度与仅授权原型不归零额度。"
+  "changelogSummary": "v1.3.0 平衡重构并去重瘦身 methodology-design-review（联动精简 references/templates.md 与 references/dispatch-notes.md，零防线丢失）：① 以「影响半径 + 局部可修」硬刀口划清真设计阻断与不触及真设计阻断红线前提下强制降级的 4 类编码可快验实现项（禁单仓串行制造后批零修改前批文件硬锁）；② 将 L2/L3 结束条件重构为「视角全覆盖 + 仅动地基才清零」（末视角本身无阻断即闭环，统一按动地基 vs 非动地基定义视角覆盖与不清零既覆盖视角的局部收口核销闭环，核销须本轮阻断 = 0 且不重置 4 轮预算或白纸审额度）；③ 拆除冻结区零字节与逐行授权引述行枷锁，改为拆分合龙只审跨模块接缝、接口微调原地更新标变更点（波及已稳固子方案内部机制/状态归属/核心不变量时按动地基清零重审）；④ 规则本体短句瘦身与三文件单一权威去重，100% 保留全部既有硬防线。"
 }
